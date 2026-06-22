@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "nombre": "Titanic",
+    "precio": 1000,
+    "img": "img/Titanic_poster.png",
+    "genero": "Romance/Aventura"
+  },
+  {
+    "id": "2",
+    "nombre": "Harry Potter y la piedra filosofal",
+    "precio": 1200,
+    "img": "img/harry_potter_poster.webp",
+    "genero": "Fantasía"
+  },
+  {
+    "id": "3",
+    "nombre": "Star Wars: Episodio IV",
+    "precio": 1350,
+    "img": "img/star_wars_poster.jpg",
+    "genero": "Ciencia Ficción/Acción"
+  },
+  {
+    "id": "4",
+    "nombre": "Jurassic Park",
+    "precio": 1100,
+    "img": "img/jurassic_park_poster.webp",
+    "genero": "Aventura/Ciencia Ficción"
+  }
+]

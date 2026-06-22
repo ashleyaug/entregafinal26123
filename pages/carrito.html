@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,400;0,600;0,700;0,800;1,100;1,400;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>Carrito</title>
+</head>
+<body>
+    <header>
+        <img class="img-logo" src="../img/Blockbuster_logo.png" alt="Logo Blockbuster">
+        
+        <nav class="header-nav">
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="./contacto.html">Contacto</a></li>
+            <li>
+            <a href="./carrito.html" class="carrito-icono"
+              >🛒<span id="contador-carrito">0</span></a>
+          </li>
+        </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Carrito de compras</h1>
+        <section id="contenedor-carrito" class="contenedor-tarjetas">
+            <!--productos del carrito-->
+        </section>
+
+        <div id="acciones-carrito" class="acciones-carrito">
+            <!--botones de eliminar y finalizar compra agregados desde JS-->
+        </div>
+
+        <section id="resumen-carrito">
+            <!--resumen de la compra-->
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Sitio realizado por Ashley Augustower para la entrega de Talento Tech</p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="../img/whatsapp.png" alt="logo de whatsapp" /></li>
+          <li><img src="../img/instagram.png" alt="logo de instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="../js/carrito.js" type="module"></script>
+
+</body>
+</html>

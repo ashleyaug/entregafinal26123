@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,400;0,600;0,700;0,800;1,100;1,400;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>Blockbuster</title>
+</head>
+<body>
+    <header>
+      <img class="img-logo" src="./img/Blockbuster_logo.png" alt="Logo Blockbuster">
+
+      <nav class="header-nav">
+        <ul>
+          <li>
+            <a href="./index.html">Inicio</a>
+          </li>
+          <li>
+            <a href="./pages/contacto.html">Contacto</a>
+          </li>
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono"
+              >🛒<span id="contador-carrito">0</span></a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="titulo-home">Bienvenidos a Blockbuster</h1>
+      <p class="parrafo">
+        Tu lugar para encontrar todas tus películas favoritas.
+      </p>
+
+      <section>
+        <!-- agregamos id -->
+        <h2 class="titulo-productos">Nuestro catálogo</h2>
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+          <!--
+          <article class="card">
+            <img src="./img/Titanic_poster.png" alt="Poster de la película Titanic" />
+            <h3>Titanic</h3>
+            <p>Género: Romance/Aventura</p>
+            <p>Precio alquiler: $1000</p>
+            <button class="btn bg-secondary">Agregar al carrito</button>
+          </article>
+
+          <article class="card">
+            <img src="./img/harry_potter_poster.webp" alt="Poster de la película Harry Potter" />
+            <h3>Harry Potter y la piedra filosofal</h3>
+            <p>Género: Fantasía</p>
+            <p>Precio alquiler: $1200</p>
+            <button class="btn bg-secondary">Agregar al carrito</button>
+          </article>
+
+          <article class="card">
+            <img src="./img/star_wars_poster.jpg" alt="Poster de la película Star Wars" />
+            <h3>Star Wars: Episodio IV</h3>
+            <p>Género: Ciencia ficción/Acción</p>
+            <p>Precio alquiler: $1350</p>
+            <button class="btn bg-secondary">Agregar al carrito</button>
+          </article>
+
+          <article class="card">
+            <img src="./img/jurassic_park_poster.webp" alt="Poster de la película Jurassic Park" />
+            <h3>Jurassic Park</h3>
+            <p>Género: Aventura/Ciencia ficción</p>
+            <p>Precio alquiler: $1100</p>
+            <button class="btn bg-secondary">Agregar al carrito</button>
+          </article>
+          -->
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Sitio realizado por Ashley Augustower para la entrega de Talento Tech</p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="./img/whatsapp.png" alt="logo de whatsapp" /></li>
+          <li><img src="./img/instagram.png" alt="logo de instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+    <!-- agregamos index.js -->
+    <script src="./js/index.js" type="module"></script>
+</body>
+</html>
